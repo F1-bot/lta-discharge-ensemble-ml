@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article."
+title: "LTA Discharge Ensemble ML"
+authors:
+  - family-names: Neftissov
+    given-names: Alexandr
+  - family-names: Biloshchytskyi
+    given-names: Andrii
+  - family-names: Kazambayev
+    given-names: Ilyas
+  - family-names: Dolhopolov
+    given-names: Serhii
+  - family-names: Honcharenko
+    given-names: Tetyana
+date-released: 2025-06-15
+version: 1.0.0
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "An Advanced Ensemble Machine Learning Framework for Estimating Long-Term Average Discharge at Hydrological Stations Using Global Metadata"
+  authors:
+    - family-names: Neftissov
+      given-names: Alexandr
+    - family-names: Biloshchytskyi
+      given-names: Andrii
+    - family-names: Kazambayev
+      given-names: Ilyas
+    - family-names: Dolhopolov
+      given-names: Serhii
+    - family-names: Honcharenko
+      given-names: Tetyana
+  journal: "Water"
+  year: 2025
+  volume: 17
+  issue: 14
+  doi: 10.3390/w17142097

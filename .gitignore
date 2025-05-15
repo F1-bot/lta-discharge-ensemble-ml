@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.h5
+*.keras
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# GRDC dataset is distributed by BfG under their own licence; do not redistribute.
+GRDC_Stations.csv
+
+# Generated figures / artefacts
+*.png
+!**/docs/*.png

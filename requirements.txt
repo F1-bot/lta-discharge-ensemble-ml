@@ -1,0 +1,29 @@
+# Minimum requirements for LTA_Discharge_Ensemble_ML.ipynb
+# Tested with Python 3.10.
+
+# Core scientific stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+statsmodels>=0.14
+
+# Plotting
+matplotlib>=3.7
+seaborn>=0.13
+
+# Gradient boosting
+xgboost>=2.0
+lightgbm>=4.0
+catboost>=1.2
+
+# Deep learning (TensorFlow/Keras)
+tensorflow>=2.13
+
+# Hyperparameter search & interpretability
+optuna>=3.4
+shap>=0.44
+
+# Jupyter
+jupyterlab>=4.0
+ipykernel>=6.25
